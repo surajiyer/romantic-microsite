@@ -1,0 +1,28 @@
+.train-graphic {
+  display: block;
+  width: 100%;
+  overflow: visible;
+
+  circle {
+    fill: #6b2737;
+    stroke: #fff;
+    stroke-width: 4;
+  }
+}
+
+.train-body {
+  fill: #fff;
+  stroke: #6b2737;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.train-window {
+  fill: #f7b9c8;
+}
+
+.train-stripe {
+  fill: none;
+  stroke: #d6336c;
+  stroke-width: 5;
+}

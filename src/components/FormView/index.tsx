@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import type { ChangeEvent, FormEvent } from 'react'
+import './styles.scss'
 
 type FormViewProps = {
   firstName: string
@@ -21,7 +22,7 @@ export default function FormView({
   return (
     <motion.section
       key="form"
-      className="card"
+      className="card form-view"
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.9, filter: 'blur(8px)' }}
@@ -37,7 +38,7 @@ export default function FormView({
             type="text"
             autoComplete="off"
             value={firstName}
-            onChange={(e: ChangeEvent<HTMLInputElement>) => onFirstNameChange(e.target.value)}
+            onChange={(event: ChangeEvent<HTMLInputElement>) => onFirstNameChange(event.target.value)}
             placeholder="First name"
           />
         </label>
@@ -48,7 +49,7 @@ export default function FormView({
             type="text"
             autoComplete="off"
             value={lastName}
-            onChange={(e: ChangeEvent<HTMLInputElement>) => onLastNameChange(e.target.value)}
+            onChange={(event: ChangeEvent<HTMLInputElement>) => onLastNameChange(event.target.value)}
             placeholder="Last name"
           />
         </label>

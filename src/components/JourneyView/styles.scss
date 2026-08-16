@@ -1,0 +1,302 @@
+.journey {
+  position: relative;
+  width: min(100%, 1100px);
+  height: 240svh;
+}
+
+.journey-sticky {
+  position: sticky;
+  top: 0;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  width: 100%;
+  height: 100svh;
+  min-height: 540px;
+  padding: clamp(28px, 6vh, 72px) 0 clamp(24px, 5vh, 56px);
+  overflow: hidden;
+}
+
+.journey-heading {
+  position: relative;
+  z-index: 4;
+
+  p {
+    margin: 0 0 8px;
+    color: #a15667;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  h3 {
+    margin: 0;
+    color: #6b2737;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    font-weight: 700;
+    text-shadow: 0 4px 18px rgb(107 39 55 / 18%);
+  }
+}
+
+.journey-scene {
+  display: grid;
+  grid-template-rows: 150px minmax(0, 1fr);
+  gap: clamp(16px, 3vh, 28px);
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.journey-animation {
+  position: relative;
+  min-height: 150px;
+}
+
+.journey-memory {
+  position: relative;
+  height: 100%;
+  min-height: 0;
+  box-shadow: none;
+
+  img {
+    min-height: 0;
+    background: #f7eef1;
+    object-fit: cover;
+  }
+
+  figcaption {
+    gap: 10px;
+    padding: clamp(20px, 3vw, 36px);
+    font-size: 0.9rem;
+  }
+
+  strong {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+  }
+}
+
+.journey-memory-placeholder {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  background: #f7eef1;
+  color: #6b2737;
+  text-align: center;
+
+  span {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.5rem, 3vw, 2.4rem);
+  }
+
+  code {
+    color: #a15667;
+    font-size: 0.75rem;
+  }
+}
+
+.journey-route {
+  position: absolute;
+  top: 28px;
+  left: 4%;
+  width: 92%;
+  height: 80px;
+  overflow: visible;
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 5;
+}
+
+.journey-route-base {
+  stroke: rgb(107 39 55 / 16%);
+  stroke-dasharray: 2 13;
+}
+
+.journey-route-travelled {
+  stroke: #d6336c;
+}
+
+.journey-station {
+  position: absolute;
+  top: 61px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  color: #6b2737;
+  transform: translateX(-50%);
+
+  strong {
+    margin-top: 13px;
+    font-size: 0.8rem;
+  }
+
+  small {
+    margin-top: 2px;
+    color: #a15667;
+    font-size: 0.65rem;
+  }
+}
+
+.journey-station-mumbai {
+  left: 8%;
+}
+
+.journey-station-paris {
+  left: 50%;
+}
+
+.journey-station-montpellier {
+  left: 90%;
+}
+
+.journey-landmark {
+  position: absolute;
+  bottom: 13px;
+  left: 50%;
+  width: 74px;
+  height: 58px;
+  transform: translateX(-50%);
+}
+
+.journey-dot {
+  position: relative;
+  width: 13px;
+  height: 13px;
+  background: #fff;
+  border: 3px solid #d6336c;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgb(214 51 108 / 12%);
+}
+
+.journey-flight-track {
+  position: absolute;
+  top: 68px;
+  right: clamp(45px, 7vw, 75px);
+  left: clamp(45px, 7vw, 75px);
+  z-index: 4;
+}
+
+.journey-flight {
+  position: absolute;
+  top: 0;
+  width: clamp(74px, 10vw, 112px);
+  filter: drop-shadow(0 8px 7px rgb(107 39 55 / 18%));
+  transform: translate(-50%, -50%);
+}
+
+.journey-train-track {
+  position: absolute;
+  top: 32px;
+  right: clamp(45px, 7vw, 75px);
+  left: clamp(45px, 7vw, 75px);
+  z-index: 3;
+}
+
+.journey-train {
+  position: absolute;
+  top: 0;
+  width: clamp(90px, 14vw, 150px);
+  filter: drop-shadow(0 10px 9px rgb(107 39 55 / 18%));
+  transform: translateX(-50%);
+
+  .train-graphic {
+    display: block;
+    width: 100%;
+    overflow: visible;
+  }
+}
+
+@media (width <= 800px) {
+  .journey-memory {
+      grid-template-columns: minmax(0, 1.1fr) minmax(220px, 0.9fr);
+    }
+}
+
+@media (width <= 600px) {
+  .journey {
+      width: 100%;
+      height: 220svh;
+    }
+
+  .journey-sticky {
+      padding: 42px 0 28px;
+    }
+
+  .journey-memory {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto minmax(0, 1fr);
+      height: auto;
+      align-self: start;
+
+      img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+      }
+
+      figcaption {
+        gap: 8px;
+        padding: 16px;
+        font-size: 0.75rem;
+        line-height: 1.45;
+      }
+
+      strong {
+        font-size: 1.35rem;
+      }
+    }
+
+  .journey-memory-placeholder {
+      min-height: 180px;
+      padding: 12px;
+
+      span {
+        font-size: 1.25rem;
+      }
+
+      code {
+        font-size: 0.6rem;
+        overflow-wrap: anywhere;
+      }
+    }
+
+  .journey-heading p {
+      font-size: 0.58rem;
+      letter-spacing: 0.1em;
+    }
+
+  .journey-route {
+      left: 2%;
+      width: 96%;
+    }
+
+  .journey-station {
+      width: 90px;
+
+      strong {
+        font-size: 0.68rem;
+      }
+
+      small {
+        max-width: 80px;
+        font-size: 0.58rem;
+      }
+    }
+
+  .journey-landmark {
+      width: 58px;
+      height: 48px;
+    }
+
+  .journey-train {
+      width: 92px;
+    }
+
+  .journey-flight {
+      width: 76px;
+    }
+}

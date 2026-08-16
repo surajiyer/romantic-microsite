@@ -1,3 +1,5 @@
+import './styles.scss'
+
 export default function TrainGraphic() {
   return (
     <svg className="train-graphic" viewBox="0 0 190 76" aria-hidden="true">

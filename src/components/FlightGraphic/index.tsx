@@ -1,3 +1,5 @@
+import './styles.scss'
+
 export default function FlightGraphic() {
   return (
     <svg className="flight-graphic" viewBox="0 0 190 96" aria-hidden="true">

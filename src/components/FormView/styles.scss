@@ -1,0 +1,51 @@
+.form-view {
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 8px;
+  color: #d6336c;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.6rem;
+  font-weight: 700;
+  text-shadow: 0 4px 18px rgb(214 51 108 / 25%);
+}
+
+.subtitle {
+  margin: 0 0 28px;
+  color: #a15667;
+  font-size: 0.95rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #a15667;
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  input {
+    padding: 12px 14px;
+    color: #6b2737;
+    font-family: inherit;
+    font-size: 1rem;
+    background: #fff;
+    border: 1px solid #f3c3d1;
+    border-radius: 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    &:focus {
+      border-color: #f06595;
+      outline: none;
+      box-shadow: 0 0 0 3px rgb(240 101 149 / 20%);
+    }
+  }
+}

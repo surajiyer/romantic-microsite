@@ -5,10 +5,11 @@ import {
   useScroll,
   useTransform,
 } from 'framer-motion'
-import CityGraphic from './CityGraphic.tsx'
-import FlightGraphic from './FlightGraphic.tsx'
-import JourneyView from './JourneyView.tsx'
-import TrainGraphic from './TrainGraphic.tsx'
+import CityGraphic from '../CityGraphic'
+import FlightGraphic from '../FlightGraphic'
+import JourneyView from '../JourneyView'
+import TrainGraphic from '../TrainGraphic'
+import './styles.scss'
 
 const ENGAGEMENT_PHOTO =
   'https://images.pixieset.com/334620511/f0fbec7864b807a41bf2e75b9771f62c-xxlarge.jpg'
