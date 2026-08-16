@@ -116,12 +116,50 @@ $border-pink: #f3c3d1;
 .reveal {
   @include flex-center-col;
 
-  gap: 8px;
+  width: min(100%, 680px);
+  gap: 28px;
+  padding: 36px 0;
   text-align: center;
 }
 
 .love-note {
   @include script-heading(clamp(2.4rem, 8vw, 4.2rem), $rose, rgba(214, 51, 108, 0.25));
+}
+
+.memory {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 8px solid #fff;
+  border-radius: 8px;
+  box-shadow: 0 18px 50px rgb(107 39 55 / 22%);
+
+  img {
+    display: block;
+    width: 100%;
+    max-height: min(62vh, 560px);
+    object-fit: cover;
+  }
+
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 20px 18px 18px;
+    color: $mauve;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  span {
+    font-family: 'Dancing Script', cursive;
+    color: $plum;
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+  }
 }
 
 .bouquet {
