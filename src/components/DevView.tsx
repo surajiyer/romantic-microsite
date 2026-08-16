@@ -20,7 +20,7 @@ export default function DevView({ onBack }: DevViewProps) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.3, duration: 0.7 }}
       >
-        he is thinking about you, forever and always
+        He is thinking about you, forever and always
       </motion.h2>
 
       <button type="button" className="submit back" onClick={onBack}>

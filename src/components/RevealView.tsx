@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import RoseBouquet from './RoseBouquet.tsx'
 
 export default function RevealView() {
   return (
@@ -16,7 +15,7 @@ export default function RevealView() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.5, duration: 0.8 }}
       >
-        love you blueberry
+        Love you, blueberry!
       </motion.h2>
 
       <motion.div
@@ -25,7 +24,7 @@ export default function RevealView() {
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ delay: 0.2, duration: 0.9, ease: 'easeOut' }}
       >
-        <RoseBouquet />
+        <img src="/rose.svg" alt="A bouquet of red roses" />
       </motion.div>
     </motion.section>
   )
